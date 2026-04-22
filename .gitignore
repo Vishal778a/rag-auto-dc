@@ -1,0 +1,21 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Environments
+venv/
+env/
+ENV/
+.env
+
+# IDEs
+.idea/
+.vscode/
+
+# Ignore generated templates/images if needed
+templates/template_*.png
+*.log
+
+# Windows specific
+Thumbs.db

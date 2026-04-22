@@ -1,0 +1,6 @@
+customtkinter
+pyautogui
+pillow
+opencv-python
+requests
+python-dotenv

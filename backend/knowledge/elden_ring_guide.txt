@@ -1,0 +1,15 @@
+# Elden Ring General Strategy Guide
+
+## Boss: Margit the Fell Omen
+- Location: Stormveil Castle entrance.
+- Weakness: Fire and Poison. 
+- Strategy: Margit is fast and has long range. Use the 'Margit's Shackle' item to stun him twice during his first phase. Summon Sorcerer Rogier at the golden sign before the fog gate if you need a distraction.
+
+## General Tips for Beginners
+- Don't get greedy. Usually, you can only hit a boss once or twice before they retaliate.
+- Vigor is the most important stat. Level it up to at least 40 as soon as possible.
+- If an area is too hard, go south to the Weeping Peninsula first.
+- Rolling towards the enemy is often safer than rolling away.
+
+## Combat Mechanics: Poise
+- Every enemy has a hidden poise meter. Heavy attacks (R2) or jump attacks deal more poise damage. When it breaks, you can perform a critical hit (riposte).

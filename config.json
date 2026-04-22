@@ -1,0 +1,23 @@
+{
+    "active_profile": "elden_ring",
+    "streamerbot_url": "http://localhost:8080/execute",
+    "backend_url": "http://localhost:8000",
+    "profiles": {
+        "elden_ring": {
+            "game_name": "Elden Ring",
+            "region": [
+                440,
+                169,
+                376,
+                75
+            ],
+            "persona": "sage",
+            "death_keywords": [
+                "YOU DIED"
+            ],
+            "death_count": 0,
+            "cooldown": 10,
+            "template_image": "F:\\AI\\AntiGravity_Projects\\RAG_Auto_DC\\templates\\template_1776870482.png"
+        }
+    }
+}
